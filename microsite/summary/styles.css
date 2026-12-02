@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8f8ec;
+  color: #0a0a0a;
+  font-family: 'Imprima', sans-serif;
+  font-size: 18px;
+  line-height: 1.62;
+}
+
+a {
+  color: inherit;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #330511;
+  color: #ffffff;
+  font-family: 'Schibsted Grotesk', sans-serif;
+  font-size: 14px;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 34px;
+  padding: 26px 40px;
+}
+
+.nav a {
+  display: inline-block;
+  padding: 4px 0;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.nav a:hover {
+  border-bottom-color: #ffffff;
+}
+
+.hero {
+  background: #0a0a0a;
+  color: #f8f8ec;
+  text-align: center;
+  padding: 72px 40px 80px;
+}
+
+.hero svg {
+  display: block;
+  width: 620px;
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.hero text {
+  font-family: 'Jeju Myeongjo', serif;
+  fill: #f8f8ec;
+}
+
+.hero p {
+  max-width: 34em;
+  margin: 8px auto 0;
+  font-size: 19px;
+  color: #c9c6bd;
+}
+
+.hero .meta {
+  margin-top: 20px;
+  font-family: 'Schibsted Grotesk', sans-serif;
+  font-size: 14px;
+  color: #8f8c84;
+}
+
+.hero .meta + .meta {
+  margin-top: 4px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 40px 80px;
+}
+
+section {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  column-gap: 48px;
+  padding: 40px 0;
+  border-top: 1px solid #e3e0cf;
+  scroll-margin-top: 90px;
+}
+
+section:first-child {
+  border-top: 3px double #330511;
+}
+
+section h2 {
+  grid-column: 1;
+  grid-row: 1 / span 50;
+  font-family: 'Jeju Myeongjo', serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.15;
+  color: #330511;
+}
+
+section p {
+  grid-column: 2;
+  max-width: 640px;
+}
+
+section p + p {
+  margin-top: 1em;
+}
